@@ -1,0 +1,8 @@
+{
+  "n_rows": 100,
+  "n_numeric": 4,
+  "n_categorical": 2,
+  "chosen_k": 2,
+  "kmeans_silhouette": 0.008313875030189927,
+  "kmeans_davies_bouldin": 7.339560247476516
+}
